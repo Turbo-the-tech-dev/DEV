@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+*.egg-info/
+.venv/
+env/
+venv/
+
+# Build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Local development and temporary files
+.DS_Store
+.vscode/
+*.log
+*.tmp
+tmp/
+*.swp
+*.bak
+
+# Explicitly ignore storage and downloads based on CLAUDE.md
+storage/
+downloads/
+
+# Ignore nested .git directories to avoid complex submodule setup for a simple backup
+# This means sub-repo history will not be part of this top-level backup.
+*/.git/
